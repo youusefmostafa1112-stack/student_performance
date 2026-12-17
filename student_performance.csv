@@ -1,0 +1,61 @@
+department,course,semester,students,avg_score,pass_rate,attendance
+Computer Science,Programming,S1,88,72.0,72.7,72
+Computer Science,Programming,S2,95,89.9,92.9,92
+Computer Science,Programming,S3,102,84.0,82.1,94
+Computer Science,Programming,S4,109,63.6,62.2,62
+Computer Science,Databases,S1,64,75.9,79.1,71
+Computer Science,Databases,S2,87,68.2,68.5,64
+Computer Science,Databases,S3,104,75.3,75.0,64
+Computer Science,Databases,S4,82,75.4,71.4,69
+Computer Science,Algorithms,S1,37,65.5,64.4,67
+Computer Science,Algorithms,S2,86,91.5,92.0,97
+Computer Science,Algorithms,S3,95,77.2,80.0,73
+Computer Science,Algorithms,S4,60,73.3,70.6,77
+Information Systems,Systems Analysis,S1,95,62.9,62.5,66
+Information Systems,Systems Analysis,S2,53,76.6,79.5,86
+Information Systems,Systems Analysis,S3,92,79.7,79.7,88
+Information Systems,Systems Analysis,S4,84,85.3,83.7,82
+Information Systems,Data Mining,S1,98,63.9,59.1,67
+Information Systems,Data Mining,S2,101,68.8,66.0,66
+Information Systems,Data Mining,S3,114,79.3,76.2,82
+Information Systems,Data Mining,S4,77,74.9,73.4,72
+Information Systems,Web Design,S1,56,73.3,69.5,81
+Information Systems,Web Design,S2,82,75.7,72.8,73
+Information Systems,Web Design,S3,119,69.9,73.1,64
+Information Systems,Web Design,S4,55,88.0,92.1,88
+Engineering,Circuits,S1,97,64.6,63.9,62
+Engineering,Circuits,S2,66,75.0,72.0,77
+Engineering,Circuits,S3,87,63.3,64.7,66
+Engineering,Circuits,S4,71,75.1,71.3,92
+Engineering,Mechanics,S1,39,71.5,70.4,78
+Engineering,Mechanics,S2,78,65.5,65.9,72
+Engineering,Mechanics,S3,96,72.8,68.8,71
+Engineering,Mechanics,S4,102,72.7,75.6,70
+Engineering,Math,S1,62,72.3,75.1,92
+Engineering,Math,S2,82,78.1,78.8,85
+Engineering,Math,S3,96,77.6,75.9,89
+Engineering,Math,S4,52,83.9,86.2,96
+Business,Accounting,S1,51,62.6,65.4,62
+Business,Accounting,S2,76,62.6,62.9,63
+Business,Accounting,S3,86,78.3,80.2,88
+Business,Accounting,S4,47,66.8,65.3,70
+Business,Marketing,S1,92,64.9,66.4,73
+Business,Marketing,S2,118,71.6,69.4,66
+Business,Marketing,S3,76,77.5,76.5,81
+Business,Marketing,S4,58,76.3,73.6,76
+Business,Statistics,S1,105,74.8,76.6,86
+Business,Statistics,S2,42,88.5,91.3,94
+Business,Statistics,S3,43,64.3,62.7,62
+Business,Statistics,S4,64,77.3,75.2,73
+Science,Physics,S1,66,76.9,75.9,82
+Science,Physics,S2,72,76.9,79.3,81
+Science,Physics,S3,108,84.5,81.5,97
+Science,Physics,S4,76,66.3,69.4,65
+Science,Chemistry,S1,114,70.9,70.7,81
+Science,Chemistry,S2,113,80.1,82.6,97
+Science,Chemistry,S3,75,69.1,69.8,74
+Science,Chemistry,S4,44,75.3,76.3,88
+Science,Biology,S1,37,78.9,80.3,90
+Science,Biology,S2,100,79.3,78.4,90
+Science,Biology,S3,38,73.4,69.5,87
+Science,Biology,S4,70,75.1,76.5,89
